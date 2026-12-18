@@ -7,24 +7,40 @@ import {
 } from "@/lib/limeIntegration";
 import { LimeDropReceiver } from "./LimeDropReceiver";
 import { CompanyUserContext } from "@/hooks/companyUserContext";
+
+function AccessMessage({ children }: { children: ReactNode }) {
+  return (
+    <main className="grid min-h-screen place-items-center bg-background p-6">
+      <section className="w-full max-w-md rounded-3xl border border-border bg-card p-8 shadow-xl">
+        <p className="font-black text-accent">LimeService</p>
+        <p className="mt-4 text-base" role="status">{children}</p>
+      </section>
+    </main>
+  );
+}
+
 export function CompanyAccess({ children }: { children: ReactNode }) {
   const auth = useCompanyAuth();
   const loginUrl = companyLoginUrl(window.location);
+
   useEffect(() => {
     if (supabase && auth.status === "signed-out")
       openLimeDropDestination(loginUrl);
   }, [auth.status, loginUrl]);
+
   if (supabase && auth.status === "authenticated" && auth.user) {
     return (
       <CompanyUserContext.Provider value={auth.user}>
         {children}
+        <AccessMessage>LimeDropを受信待機中です。</AccessMessage>
         <LimeDropReceiver key={auth.user.id} userId={auth.user.id} />
       </CompanyUserContext.Provider>
     );
   }
-  // Initial verification stays private without flashing a login-check page.
+
   if (supabase && auth.status === "checking")
-    return <div className="min-h-screen bg-background" aria-busy="true" />;
+    return <AccessMessage>LimeNoteのログイン状態を確認しています…</AccessMessage>;
+
   return (
     <main className="grid min-h-screen place-items-center bg-background p-6">
       <section
