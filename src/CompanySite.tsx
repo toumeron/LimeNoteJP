@@ -1,10 +1,6 @@
-import { useEffect } from "react";
-import App from "./redesign/App";
-import "./redesign/index.css";
+import { RouterProvider } from "@tanstack/react-router";
+import { getRouter } from "./router";
+const router = getRouter();
 export default function CompanySite() {
-  useEffect(() => {
-    document.documentElement.classList.add("js-reveal");
-    return () => document.documentElement.classList.remove("js-reveal");
-  }, []);
-  return <App />;
+  return <RouterProvider router={router} />;
 }
