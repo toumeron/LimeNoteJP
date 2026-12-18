@@ -1,21 +1,21 @@
-/* ---------- Company ---------- */
+.site-shell /* ---------- Company ---------- */
 .company-intro {
   display: grid;
   grid-template-columns: 280px 1fr;
   gap: 56px;
   padding-bottom: 72px;
 }
-.company-intro h2 {
+.site-shell .company-intro h2 {
   font: 400 24px/1.8 var(--serif);
 }
-.company-intro p + p {
+.site-shell .company-intro p + p {
   margin-top: 20px;
 }
-.company-intro p {
+.site-shell .company-intro p {
   font-size: 16px;
   line-height: 2.05;
 }
-.company-browser {
+.site-shell .company-browser {
   display: grid;
   grid-template-columns: 280px 1fr;
   gap: 56px;
@@ -23,13 +23,13 @@
   border-top: 1px solid var(--line);
   padding-top: 48px;
 }
-.side-tabs {
+.site-shell .side-tabs {
   position: sticky;
   top: 96px;
   display: flex;
   flex-direction: column;
 }
-.side-tabs button {
+.site-shell .side-tabs button {
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -44,27 +44,27 @@
     background 0.25s,
     border-color 0.25s;
 }
-.side-tabs button:first-child {
+.site-shell .side-tabs button:first-child {
   border-top: 1px solid var(--line);
 }
-.side-tabs small {
+.site-shell .side-tabs small {
   font: 400 10px/1 var(--mono);
   letter-spacing: 0.22em;
   color: var(--teal);
 }
-.side-tabs span {
+.site-shell .side-tabs span {
   font-size: 15px;
   line-height: 1.6;
 }
-.side-tabs button:hover {
+.site-shell .side-tabs button:hover {
   background: #ffffff80;
 }
-.side-tabs button[aria-selected="true"] {
+.site-shell .side-tabs button[aria-selected="true"] {
   background: #fff;
   border-left-color: var(--dark);
   font-weight: 600;
 }
-.company-panel {
+.site-shell .company-panel {
   min-width: 0;
   padding: 56px 56px 64px;
   background: #ffffffd9;
@@ -72,41 +72,41 @@
   border-radius: 8px 80px 8px 8px;
   animation: surface-in 0.45s ease both;
 }
-.panel-title {
+.site-shell .panel-title {
   font: 400 clamp(28px, 3.4vw, 42px) / 1.5 var(--serif);
   padding-bottom: 24px;
   margin-bottom: 32px;
   border-bottom: 1px solid var(--line);
 }
-.panel-lead {
+.site-shell .panel-lead {
   margin-bottom: 32px;
   font-size: 16px;
   line-height: 2;
 }
-.sub-title {
+.site-shell .sub-title {
   display: flex;
   align-items: center;
   gap: 14px;
   margin: 64px 0 28px;
   font: 400 24px/1.5 var(--serif);
 }
-.sub-title::before {
+.site-shell .sub-title::before {
   content: "";
   width: 10px;
   height: 10px;
   background: var(--teal);
 }
-.card-grid {
+.site-shell .card-grid {
   display: grid;
   gap: 20px;
 }
-.card-grid.cols-3 {
+.site-shell .card-grid.cols-3 {
   grid-template-columns: repeat(3, 1fr);
 }
-.card-grid.cols-2 {
+.site-shell .card-grid.cols-2 {
   grid-template-columns: repeat(2, 1fr);
 }
-.card {
+.site-shell .card {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -116,58 +116,58 @@
   border: 1px solid var(--line);
   border-radius: 8px;
 }
-.card svg {
+.site-shell .card svg {
   width: 28px;
   height: 28px;
   stroke-width: 1.4;
   color: var(--teal);
 }
-.card h4 {
+.site-shell .card h4 {
   font: 400 22px/1.5 var(--serif);
 }
-.card p {
+.site-shell .card p {
   font-size: 15px;
   line-height: 1.95;
   flex: 1;
 }
-.message-lead {
+.site-shell .message-lead {
   font: 400 26px/1.7 var(--serif);
   margin-bottom: 32px;
 }
-.prose p {
+.site-shell .prose p {
   max-width: 44em;
   font-size: 16px;
   line-height: 2.15;
 }
-.prose p + p {
+.site-shell .prose p + p {
   margin-top: 1.5em;
 }
-.signature {
+.site-shell .signature {
   margin-top: 56px;
   text-align: right;
   line-height: 2;
 }
-.signature strong {
+.site-shell .signature strong {
   font: 500 22px var(--serif);
   margin-left: 6px;
 }
-.vision-statement {
+.site-shell .vision-statement {
   padding: 44px 48px 48px;
   background: var(--dark);
   color: #fff;
   border-radius: 8px;
 }
-.vision-statement h3 {
+.site-shell .vision-statement h3 {
   font: 400 28px/1.5 var(--serif);
   margin-bottom: 16px;
   color: var(--cyan);
 }
-.vision-statement p {
+.site-shell .vision-statement p {
   font-size: 17px;
   line-height: 2.1;
   max-width: 44em;
 }
-.note-box {
+.site-shell .note-box {
   display: flex;
   gap: 24px;
   margin-top: 64px;
@@ -175,32 +175,32 @@
   background: var(--cyan-pale);
   border-radius: 8px;
 }
-.note-box svg {
+.site-shell .note-box svg {
   width: 40px;
   height: 40px;
   flex-shrink: 0;
   stroke-width: 1.2;
   color: var(--teal);
 }
-.note-box h3 {
+.site-shell .note-box h3 {
   font: 400 22px/1.6 var(--serif);
   margin-bottom: 10px;
 }
-.note-box p {
+.site-shell .note-box p {
   font-size: 15px;
   line-height: 2;
 }
-.leaders article {
+.site-shell .leaders article {
   display: grid;
   grid-template-columns: 112px 1fr;
   gap: 36px;
   padding: 36px 0;
   border-bottom: 1px solid var(--line);
 }
-.leaders article:first-child {
+.site-shell .leaders article:first-child {
   border-top: 1px solid var(--line);
 }
-.leader-initial {
+.site-shell .leader-initial {
   display: grid;
   place-items: center;
   width: 112px;
@@ -209,45 +209,45 @@
   background: var(--cyan);
   font: 400 44px/1 var(--serif);
 }
-.role-label {
+.site-shell .role-label {
   font-size: 13px;
   font-weight: 500;
   color: var(--teal);
 }
-.leaders h3 {
+.site-shell .leaders h3 {
   font: 400 30px/1.5 var(--serif);
   margin-bottom: 10px;
 }
-.leaders p {
+.site-shell .leaders p {
   font-size: 15px;
   line-height: 2;
 }
-.leaders h4 {
+.site-shell .leaders h4 {
   margin-top: 20px;
   font-size: 14px;
   font-weight: 600;
   color: var(--teal);
 }
-.access-address h3 {
+.site-shell .access-address h3 {
   font: 400 24px/1.5 var(--serif);
   margin-bottom: 12px;
 }
-.access-address p {
+.site-shell .access-address p {
   font-size: 15px;
   line-height: 2;
 }
-.access-address .address-line {
+.site-shell .access-address .address-line {
   font: 400 26px/1.6 var(--serif);
   margin-bottom: 12px;
 }
-.access-address {
+.site-shell .access-address {
   margin-bottom: 32px;
 }
-.company-panel > .btn {
+.site-shell .company-panel > .btn {
   margin-top: 32px;
 }
 
-/* ---------- Recruit ---------- */
+.site-shell /* ---------- Recruit ---------- */
 .recruit-intro {
   position: relative;
   isolation: isolate;
@@ -256,15 +256,15 @@
   border-radius: 8px;
   overflow: hidden;
 }
-.recruit-scene {
+.site-shell .recruit-scene {
   position: absolute;
   inset: 0;
   overflow: hidden;
 }
-.recruit-scene > .ambient-field {
+.site-shell .recruit-scene > .ambient-field {
   opacity: 0.7;
 }
-.recruit-scene img {
+.site-shell .recruit-scene img {
   position: absolute;
   z-index: 1;
   right: 0;
@@ -277,7 +277,7 @@
   mix-blend-mode: multiply;
   opacity: 0.85;
 }
-.recruit-intro h2 {
+.site-shell .recruit-intro h2 {
   position: absolute;
   z-index: 2;
   left: 4%;
@@ -286,22 +286,22 @@
   font: 400 clamp(36px, 6.9vw, 88px) / 1.38 var(--serif);
   letter-spacing: -0.025em;
 }
-.recruit-intro h2 span {
+.site-shell .recruit-intro h2 span {
   display: table;
   background: #fff;
   padding: 0 0.15em 0.08em;
   margin: 0 0 10px;
   animation: cover-in 1.2s cubic-bezier(0, 0, 0.2, 1) both;
 }
-.recruit-intro h2 span + span {
+.site-shell .recruit-intro h2 span + span {
   margin-left: 9%;
   animation-delay: 0.25s;
 }
-.recruit-message {
+.site-shell .recruit-message {
   position: relative;
   padding: 108px 8% 100px;
 }
-.recruit-message::before {
+.site-shell .recruit-message::before {
   content: "";
   position: absolute;
   height: 1px;
@@ -310,63 +310,63 @@
   left: calc(50% - 40px);
   background: #8eabb4;
 }
-.recruit-message p {
+.site-shell .recruit-message p {
   max-width: 740px;
   margin-inline: auto;
   font-size: 16px;
   line-height: 2.1;
 }
-.recruit-message p + p {
+.site-shell .recruit-message p + p {
   margin-top: 28px;
 }
-.recruit-message .recruit-message-lead {
+.site-shell .recruit-message .recruit-message-lead {
   font: 500 clamp(22px, 3vw, 34px) / 1.9 var(--serif);
   text-wrap: pretty;
   margin-bottom: 40px;
 }
-.recruit-culture {
+.site-shell .recruit-culture {
   padding: 56px 48px 64px;
   background: #ffffffcf;
   border-radius: 8px 100px 8px 8px;
 }
-.rec-title {
+.site-shell .rec-title {
   font: 400 clamp(34px, 5vw, 60px) / 1.4 var(--serif);
   padding-bottom: 28px;
   margin-bottom: 40px;
   border-bottom: 1px solid var(--line);
 }
-.culture-grid {
+.site-shell .culture-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 40px;
 }
-.culture-grid h3 {
+.site-shell .culture-grid h3 {
   font: 400 22px/1.6 var(--serif);
   margin-bottom: 12px;
 }
-.culture-grid p {
+.site-shell .culture-grid p {
   font-size: 15px;
   line-height: 2;
 }
-.recruit-opportunities {
+.site-shell .recruit-opportunities {
   margin-top: 100px;
 }
-.recruit-opportunities .rec-title {
+.site-shell .recruit-opportunities .rec-title {
   margin-bottom: 8px;
 }
-.job {
+.site-shell .job {
   padding: 36px 0;
   border-bottom: 1px solid var(--line);
 }
-.job-title {
+.site-shell .job-title {
   font: 400 30px/1.6 var(--serif);
 }
-.job-intro {
+.site-shell .job-intro {
   margin: 8px 0 16px;
   font-size: 15px;
   line-height: 2;
 }
-.job-details > summary {
+.site-shell .job-details > summary {
   list-style: none;
   display: flex;
   align-items: center;
@@ -376,10 +376,10 @@
   font-weight: 500;
   cursor: pointer;
 }
-.job-details > summary::-webkit-details-marker {
+.site-shell .job-details > summary::-webkit-details-marker {
   display: none;
 }
-.job-details > summary span {
+.site-shell .job-details > summary span {
   display: grid;
   place-items: center;
   width: 40px;
@@ -392,13 +392,13 @@
     background 0.25s,
     transform 0.25s;
 }
-.job-details > summary:hover span {
+.site-shell .job-details > summary:hover span {
   background: var(--teal);
 }
-.job-details[open] > summary span {
+.site-shell .job-details[open] > summary span {
   transform: rotate(45deg);
 }
-.job-content {
+.site-shell .job-content {
   margin-top: 12px;
   padding: 16px 40px 40px;
   background: #ffffffdd;
@@ -406,27 +406,27 @@
   border-radius: 8px;
   animation: surface-in 0.5s ease both;
 }
-.job-content > section {
+.site-shell .job-content > section {
   padding-top: 32px;
 }
-.job-content h4 {
+.site-shell .job-content h4 {
   font: 500 22px/1.6 var(--serif);
   margin-bottom: 14px;
 }
-.job-content p {
+.site-shell .job-content p {
   font-size: 15px;
   line-height: 2;
 }
-.job-content p + p {
+.site-shell .job-content p + p {
   margin-top: 8px;
 }
-.tag-list {
+.site-shell .tag-list {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
   margin-bottom: 14px;
 }
-.tag-list li {
+.site-shell .tag-list li {
   padding: 4px 14px;
   background: var(--cyan-pale);
   border: 1px solid var(--cyan);
@@ -434,36 +434,36 @@
   font-size: 14px;
   font-weight: 500;
 }
-.body-list {
+.site-shell .body-list {
   margin-top: 12px;
   padding-left: 1.2em;
   list-style: disc;
   font-size: 15px;
   line-height: 2;
 }
-.flow {
+.site-shell .flow {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
 }
-.flow li {
+.site-shell .flow li {
   padding: 20px 20px 24px;
   border-top: 2px solid var(--ink);
 }
-.flow h5 {
+.site-shell .flow h5 {
   margin: 12px 0 8px;
   font: 500 18px/1.5 var(--serif);
 }
-.flow p {
+.site-shell .flow p {
   font-size: 14px;
 }
-.job-content .entry-box {
+.site-shell .job-content .entry-box {
   margin-top: 32px;
   padding: 32px;
   background: var(--cyan-soft);
   border-radius: 8px;
 }
-.entry-box .btn {
+.site-shell .entry-box .btn {
   margin-top: 20px;
 }
 
