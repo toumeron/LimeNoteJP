@@ -32,7 +32,6 @@ export function CompanyAccess({ children }: { children: ReactNode }) {
     return (
       <CompanyUserContext.Provider value={auth.user}>
         {children}
-        <AccessMessage>LimeDropを受信待機中です。</AccessMessage>
         <LimeDropReceiver key={auth.user.id} userId={auth.user.id} />
       </CompanyUserContext.Provider>
     );
